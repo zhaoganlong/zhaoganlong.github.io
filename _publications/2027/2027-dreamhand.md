@@ -1,9 +1,10 @@
 ---
-title: "ACE-Ego-Hand: Repurposing Video Diffusion Models for Occlusion-Robust Egocentric 3D Hand Motion Recovery"
-date: 2026-08-20 00:04:00 +0800
+title: "DreamHand: Repurposing Video Diffusion Models for Occlusion-Robust Egocentric 3D Hand Motion Recovery"
+date: 2026-12-01 00:00:00 +0800
 selected: false
-pub: arXiv preprint
-pub_date: "2026"
+pub: AAAI Conference on Artificial Intelligence (AAAI)
+pub_date: "2027"
+pub_last: "(accepted)"
 authors:
   - Yufei Liu
   - Xixi Wang
