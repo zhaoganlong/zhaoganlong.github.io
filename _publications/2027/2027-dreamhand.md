@@ -5,6 +5,9 @@ selected: false
 pub: AAAI Conference on Artificial Intelligence (AAAI)
 pub_date: "2027"
 pub_last: "(accepted)"
+cover: /assets/images/covers/dreamhand.webp
+cover_alt: "DreamHand geometry encoder and hand motion recovery pipeline"
+cover_source: https://ggxxii.github.io/ace-ego-hand/
 authors:
   - Yufei Liu
   - Xixi Wang

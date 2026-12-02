@@ -325,6 +325,35 @@ a:hover {
     max-height: 120px;
 }
 
+.publication-cover-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    background: #fff;
+    border: 1px solid #e9edf2;
+    border-radius: 0.5rem;
+    overflow: hidden;
+}
+
+.publication-cover-link:hover,
+.publication-cover-link:focus-visible {
+    border-color: #779ac1;
+}
+
+.publication-cover {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.publication-cover-mobile {
+    max-width: 480px;
+    margin: 0 auto;
+}
+
 .abstract-body {
     min-height: 100px;
 }

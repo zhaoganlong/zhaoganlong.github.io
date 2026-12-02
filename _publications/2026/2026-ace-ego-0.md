@@ -4,6 +4,9 @@ date: 2026-06-01 00:03:00 +0800
 selected: true
 pub: Conference on Robot Learning (CoRL)
 pub_date: "2026"
+cover: /assets/images/covers/ace-ego-0.webp
+cover_alt: "ACE-Ego-0 unifies human, robot, and simulation data for VLA pretraining"
+cover_source: https://acerobotics2025.github.io/ACE-Ego-0/
 authors:
   - Hao Li*
   - Ganlong Zhao*#
