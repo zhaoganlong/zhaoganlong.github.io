@@ -10,7 +10,7 @@ cover_alt: "DreamHand geometry encoder and hand motion recovery pipeline"
 cover_source: https://ggxxii.github.io/ace-ego-hand/
 authors:
   - Yufei Liu
-  - Xixi Wang
+  - Yuxi Wang
   - Hao Li
   - Ganlong Zhao
   - Kaitong Cai
