@@ -352,6 +352,13 @@ a:hover {
 .publication-cover-mobile {
     max-width: 480px;
     margin: 0 auto;
+    aspect-ratio: auto;
+    padding: 0.35rem;
+}
+
+.publication-cover-mobile .publication-cover {
+    height: auto;
+    max-height: 240px;
 }
 
 .abstract-body {
