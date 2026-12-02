@@ -19,7 +19,7 @@
                     <div class="news-item-marker" aria-hidden="true"></div>
                     <div class="news-item-body">
                         <div class="news-item-meta">
-                            <time datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: "%b %d" }}</time>
+                            <time datetime="{{ item.date | date: '%Y-%m-%d' }}">{% if item.date_approximate %}~{% endif %}{{ item.date | date: "%b %d" }}</time>
                             {% if forloop.first and forloop.parentloop.first %}<span class="news-latest-label">Latest</span>{% endif %}
                         </div>
                         <div class="news-item-title">{{ item.title }}</div>

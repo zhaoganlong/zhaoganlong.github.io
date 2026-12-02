@@ -1,9 +1,10 @@
 ---
-title: "Bridging the Agent-World Gap: Text World Models for LLM-based Agents"
-date: 2026-06-01 00:01:00 +0800
+title: "Bridging the Agent-World Gap: A Survey of Language World Models for LLM-based Agents"
+date: 2026-11-19 00:00:00 +0800
 selected: false
-pub: arXiv preprint
+pub: "IEEE Transactions on Systems, Man, and Cybernetics: Systems"
 pub_date: "2026"
+pub_last: "(accepted)"
 authors:
   - Yixia Li
   - Hongru Wang
@@ -22,5 +23,6 @@ authors:
   - Yang Liu
   - Guanbin Li
 links:
-  Paper: https://arxiv.org/abs/2606.09032
+  Paper: https://doi.org/10.1109/TSMC.2026.3756266
+  arXiv: https://arxiv.org/abs/2606.09032
 ---
